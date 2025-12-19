@@ -21,7 +21,7 @@ const contactPage = () => {
 
     try {
       console.log("Attempting to connect to backend...");
-      const response = await fetch('https://betalactic-backend-server.onrender.com/api/contact', {
+      const response = await fetch('https://betalactic-backend-server.vercel.app/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
