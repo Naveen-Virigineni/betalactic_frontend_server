@@ -1,16 +1,30 @@
-# React + Vite
+# Full-Stack Responsive Website Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully mobile and web-responsive 3-page application built as part of the technical assessment. This project demonstrates high-fidelity UI implementation, reusable component architecture, and automated email integration.
 
-Currently, two official plugins are available:
+**Live Demo:** [betalactic-frontend-server.vercel.app](https://betalactic-frontend-server.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React.js (Vite)
+- **Styling:** Tailwind CSS (Mobile-first responsive design)
+- **Animations:** Lucide React 
+- **Backend/Forms:** Node.js with Nodemailer integration
+- **Deployment:** Vercel
 
-## Expanding the ESLint configuration
+## ✨ Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Pixel Perfect Implementation:** Transformed Figma designs into a fully responsive web experience.
+- **Dynamic 3-Page Navigation:** Includes Home, Why Us, and Contact Us pages with smooth transitions.
+- **Contact Form Integration:** Integrated with a Node.js backend using **Nodemailer** to send form submissions directly to a designated inbox.
+- **Reusable Component Architecture:** Clean, modular code structure for buttons, cards, and layout wrappers to ensure maintainability.
+- **Optimized Performance:** Built with Vite for lightning-fast development and optimized production builds.
+
+## 🛠️ Installation & Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Naveen-Virigineni/betalactic_frontend_server.git](https://github.com/Naveen-Virigineni/betalactic_frontend_server.git)
+   cd betalactic_frontend_server
