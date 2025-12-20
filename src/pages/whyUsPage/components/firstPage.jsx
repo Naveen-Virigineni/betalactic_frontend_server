@@ -1,5 +1,6 @@
-
+import { useNavigate } from "react-router-dom";
 const FirstPage = () => {
+  const navigate = useNavigate();
   return (
     <section className="min-h-screen bg-white flex flex-col justify-center px-8 md:px-24 lg:px-32">
       <div className="max-w-5xl">
@@ -18,7 +19,7 @@ const FirstPage = () => {
 
         {/* Button Container */}
         <div className="flex flex-col sm:flex-row gap-4 pt-4">
-          <button className="px-8 py-3 text-lg font-semibold text-gray-900 bg-white border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors shadow-sm">
+          <button onClick={()=>navigate("/contact-us")} className="px-8 py-3 text-lg font-semibold text-gray-900 bg-white border border-gray-300 rounded-lg hover:bg-gray-50 transition-colors shadow-sm">
             Contact Us
           </button>
           
