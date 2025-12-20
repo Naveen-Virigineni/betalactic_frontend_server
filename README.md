@@ -1,4 +1,4 @@
-# Full-Stack Responsive Website Assignment
+# Betalactic Assignment - Frontend Server
 
 A fully mobile and web-responsive 3-page application built as part of the technical assessment. This project demonstrates high-fidelity UI implementation, reusable component architecture, and automated email integration.
 
